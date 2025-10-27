@@ -1,0 +1,41 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_2E2525E4_23BD_5E6A_41B4_6ACA10C5827D.label = GS__4273
+panorama_280E1F77_23BD_CA57_41BE_C58944B3285E.label = GS__4275
+panorama_280EE5D7_23BD_DE57_41B5_C29120E6CFF8.label = GS__4276
+panorama_280EFC39_23BD_CDDB_41B8_68A6E35B4B88.label = GS__4277
+panorama_280E3282_23BD_FAAE_41B2_7E7AB573C5FE.label = GS__4278
+panorama_280EC8E2_23BD_F669_41A8_63DCB5E59D54.label = GS__4279
+panorama_280E1F4B_23BD_CBBE_4162_7436A41232AE.label = GS__4280
+panorama_280E2622_23BD_DDE9_41A1_433F520806E2.label = GS__4281
+panorama_280E6C6D_23BD_CE7B_4198_09A20BAD0ABE.label = GS__4282
+panorama_280E72D1_23BD_BAAB_41B4_F83D1A98E0CA.label = GS__4283
+panorama_280E391F_23BD_B7D6_41BF_F993EFB03602.label = GS__4284
+panorama_280E0F85_23BD_4AAB_4180_0E1A45E9F2B2.label = GS__4285
+panorama_2801D5C6_23BD_5EA9_41B5_6AECB63F55F2.label = GS__4286
+panorama_280E0BF7_23BD_4A56_41A5_A113A6C5A1EB.label = GS__4287
+panorama_2801F23E_23BD_75D6_4190_BE221272B744.label = GS__4288
+
+## Skin
+
+### Button
+Button_3284A26E_23CD_5A79_4196_415A95240EEF.label = PANORAMA LIST
+Button_3284A26E_23CD_5A79_4196_415A95240EEF_mobile.label = PANORAMA LIST
+
+### Image
+Image_3284326E_23CD_5A79_41A1_D24C1AB0B156.url = skin/Image_3284326E_23CD_5A79_41A1_D24C1AB0B156_en.png
+Image_3284326E_23CD_5A79_41A1_D24C1AB0B156_mobile.url = skin/Image_3284326E_23CD_5A79_41A1_D24C1AB0B156_mobile_en.png
+
+### Multiline Text
+HTMLText_31A4E895_23CD_D6AB_41BE_C8405C43C987_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.5641025641025643vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.56vh;font-family:'Oswald';"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
+HTMLText_31A4E895_23CD_D6AB_41BE_C8405C43C987.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:3.91vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.91vh;font-family:'Oswald';"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = MTN
